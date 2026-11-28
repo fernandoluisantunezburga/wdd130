@@ -295,6 +295,7 @@ footer {
     object-fit: cover;
     border-radius: 4px;
     display: block;
+    object-position: center 25%;
 }
 
 .employee-list figcaption {
