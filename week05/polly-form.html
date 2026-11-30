@@ -1,20 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <h1>My letterring</h1>
+    <meta name="author" content="Fernando Luis Antunez Burga">
+    <meta name="description" content="WDD 130 Week 05 HTML Form activity - User Poll.">
+    <title>WDD 130 | HTML Form - User Poll</title>
 </head>
+
 <body>
+    <header>
+        <h1>WDD 130 | HTML Form - User Poll</h1>
+    </header>
+
     <main>
-        <form></form>
-        <fieldset>
-            <legend>Information of contact</legend>
-        </fieldset>
-        <fieldset>
-            <legend>Questions</legend>
-        </fieldset>
+        <form>
+            <fieldset>
+                <legend>Contact Information</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+
+                <label for="useremail">Email:</label>
+                <input type="email" id="useremail" name="useremail" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Questions</legend>
+                <label for="browser">What is your favorite internet browser?</label>
+                <select id="browser" name="browser">
+                    <option value="chrome">Chrome</option>
+                    <option value="firefox">Firefox</option>
+                    <option value="safari">Safari</option>
+                    <option value="edge">Edge</option>
+                    <option value="brave">Brave</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="pet">Do you have a household pet?</label>
+                <input type="checkbox" id="pet" name="pet">
+
+                <label for="places">List the places you have lived:</label>
+                <textarea id="places" name="places" rows="4" placeholder="Lima Peru, Arequipa Peru, Cusco Peru"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit Poll</button>
+        </form>
     </main>
+
+    <footer>
+        <p>©2026 | HTML Form - User Poll Activity | Fernando Luis Antunez Burga</p>
+    </footer>
 </body>
+
 </html>
